@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="./output.css" />
+    <title>Document</title>
+
+    <style>
+      .steam span {
+        position: absolute;
+        bottom: 0;
+        width: 3px;
+        border-radius: 3px;
+        background: linear-gradient(
+          to top,
+          rgba(242, 232, 213, 0.35),
+          transparent
+        );
+        animation: rise 3s ease-in infinite;
+      }
+      .steam span:nth-child(1) {
+        left: 0;
+        height: 40px;
+        animation-delay: 0s;
+      }
+      .steam span:nth-child(2) {
+        left: 10px;
+        height: 55px;
+        animation-delay: 0.6s;
+      }
+      .steam span:nth-child(3) {
+        left: 20px;
+        height: 35px;
+        animation-delay: 1.2s;
+      }
+      @keyframes rise {
+        0% {
+          transform: translateY(0) scaleX(1);
+          opacity: 0;
+        }
+        20% {
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-70px) scaleX(1.8);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-roast text-cream font-body grain text-white">
+    <!--Header-->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-roast backdrop-blur border-2 border-roast-line"
+    >
+      <nav
+        class="flex justify-between items-center text-white max-w-6xl mx-auto px-6 h-16"
+      >
+        <a href="#" class="font-display italic text-2xl tracking-wide"
+          >EMRAN.</a
+        >
+        <ul
+          id="nav-menu"
+          class="hidden md:static md:flex md:flex-row md:w-auto md:bg-transparent absolute top-16 left-0 flex-col gap-4 items-center w-full bg-roast backdrop-blur border-roast-line"
+        >
+          <li>
+            <a
+              href=""
+              class="relative pb-1 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+              >Home</a
+            >
+          </li>
+          <li>
+            <a
+              href=""
+              class="relative pb-1 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+              >Origins</a
+            >
+          </li>
+          <li>
+            <a
+              href=""
+              class="relative pb-1 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+              >Story</a
+            >
+          </li>
+          <li>
+            <a
+              href=""
+              class="relative pb-1 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+              >Menu</a
+            >
+          </li>
+          <li>
+            <a
+              href=""
+              class="relative pb-1 after:content-[''] after:absolute after:left-0 after:-bottom-0.5 after:h-px after:w-0 after:bg-copper after:transition-all after:duration-300 hover:after:w-full"
+              >Reviews</a
+            >
+          </li>
+        </ul>
+        <a
+          href="#"
+          class="hidden relative overflow-hidden md:flex gap-2 border border-copper px-5 py-2 tracking-wide after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition after:duration-300 hover:after:translate-y-0"
+          ><span class="relative z-10">Order Beans</span>
+          <i class="ri-arrow-right-up-line relative z-10"></i>
+        </a>
+        <a id="hamburger" class="md:hidden cursor-pointer text-2xl">
+          <i class="ri-menu-3-line flex"></i>
+        </a>
+      </nav>
+    </header>
+    <!--header-->
+
+    <!--Main-->
+    <section class="relative pt-36 pb-24 px-6">
+      <div
+        class="absolute w-[28rem] h-[28rem] bg-copper rounded-full blur-[130px] -top-32 -left-32 -z-10"
+      ></div>
+
+      <div class="max-w-6xl mx-auto flex gap-1">
+        <div class="w-3/5">
+          <p class="text-copper text-xs tracking-[0.2em] font-mono mb-4">
+            SMALL-BATCH ROASTERY — SINCE 2019
+          </p>
+          <h1
+            class="font-display text-5xl sm:text-6xl md:text-7xl leading-[1.05]"
+          >
+            Poured for people who ask
+            <span class="italic text-crema">where it's from.</span>
+          </h1>
+          <p class="max-w-lg mt-6 text-mute">
+            We roast in batches under six kilos, log every curve, and put the
+            farm's name on the bag — not a marketing name we made up.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 mt-9">
+            <a
+              href="#menu"
+              class="group relative inline-flex items-center justify-center gap-2 overflow-hidden bg-copper text-roast px-7 py-3 font-medium after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:shadow-[0_8px_24px_-8px_rgba(201,122,74,0.6)] hover:after:translate-y-0"
+            >
+              <span class="relative z-10">Shop the Roast</span>
+              <i class="relative z-10 ri-arrow-right-line"></i>
+            </a>
+            <a
+              href="#origins"
+              class="inline-flex items-center justify-center gap-2 border border-roast-line px-7 py-3 transition-colors duration-300 hover:border-copper hover:text-crema"
+            >
+              <span>See Our Origins</span>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="w-2/5 flex justify-center items-center opacity-0 translate-y-6 transition-all duration-700 ease-out delay-150 reveal"
+        >
+          <div class="relative reveal">
+            <div
+              class="w-56 h-56 md:w-64 md:h-64 rounded-full border border-roast-line grid place-items-center"
+            >
+              <i class="ri-cup-line text-7xl text-copper"></i>
+            </div>
+            <div class="steam absolute left-1/2 -top-2 -translate-x-1/2">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--main-->
+    <!-- roast curve divider -->
+    <div
+      class="max-w-4xl mx-auto px-6 py-6 text-copper opacity-0 translate-y-6 transition-all duration-700 ease-out reveal"
+    >
+      <svg viewBox="0 0 600 40" class="w-full h-8">
+        <path
+          d="M0 30 C 100 30, 120 4, 220 4 S 340 30, 440 30 S 540 6, 600 6"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          opacity="0.6"
+        />
+      </svg>
+    </div>
+    <!--Origins-->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="max-w-lg opacity-0 translate-y-6 transition-all duration-700 ease-out reveal"
+        >
+          <p class="font-mono text-xs tracking-[0.2em] text-copper mb-2">
+            WHAT WE POUR
+          </p>
+          <h2 class="font-display text-4xl">Three ways to drink it</h2>
+        </div>
+        <div class="grid grid-cols-1 gap-6 mt-10 md:grid-cols-3">
+          <div
+            class="bg-roast-light border border-roast-line p-7 transition-all duration-500 hover:-translate-y-1 hover:-rotate-[0.5deg] hover:shadow-2xl opacity-0 translate-y-6 duration-700 ease-out reveal"
+          >
+            <i class="ri-map-pin-line text-3xl text-copper"></i>
+            <h4 class="font-display text-2xl mt-4">Single-Origin</h4>
+            <p class="text-mute text-sm mt-2">
+              One farm, one harvest, no blending — tasted the way the grower
+              meant it.
+            </p>
+          </div>
+          <div
+            class="bg-roast-light border border-roast-line p-7 transition-all duration-500 hover:-translate-y-1 hover:-rotate-[0.5deg] hover:shadow-2xl opacity-0 translate-y-6 duration-700 ease-out delay-100 reveal"
+          >
+            <i class="ri-home-line text-3xl text-copper"></i>
+            <h4 class="font-display text-2xl mt-4">House Blends</h4>
+            <p class="text-mute text-sm mt-2">
+              Built for espresso — balanced body, consistent shot after shot.
+            </p>
+          </div>
+          <div
+            class="bg-roast-light border border-roast-line p-7 transition-all duration-500 hover:-translate-y-1 hover:-rotate-[0.5deg] hover:shadow-2xl opacity-0 translate-y-6 duration-700 ease-out delay-200 reveal"
+          >
+            <i class="ri-drop-line text-3xl text-copper"></i>
+            <h4 class="font-display text-2xl mt-4">Cold Brew</h4>
+            <p class="text-mute text-sm mt-2">
+              Steeped eighteen hours, low acidity, bottled the morning it ships.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--origins-->
+    <!--origins-->
+    <!--About-->
+    <section id="about" class="py-24 bg-roast-light border-y border-roast-line">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col gap-10 md:flex-row md:items-center"
+      >
+        <div
+          class="md:w-1/2 opacity-0 translate-y-6 transition-all duration-700 ease-out reveal"
+        >
+          <div
+            class="border border-roast-line aspect-[4/3] grid place-items-center"
+          >
+            <i class="ri-fire-line text-8xl text-copper/70"></i>
+          </div>
+        </div>
+        <div
+          class="md:w-1/2 opacity-0 translate-y-6 transition-all duration-700 ease-out delay-150 reveal"
+        >
+          <p class="font-mono text-xs tracking-[0.2em] text-copper mb-3">
+            THE ROASTERY
+          </p>
+          <h2 class="font-display text-4xl leading-tight">
+            Every bag carries the curve it was roasted on.
+          </h2>
+          <p class="text-mute mt-5">
+            We started with a 1kg sample roaster on a balcony. Now we run a 12kg
+            drum four days a week, and we still write the roast log by hand —
+            first crack, development time, drop temperature, all of it printed
+            on the bag.
+          </p>
+          <ul class="grid grid-cols-2 gap-y-3 mt-8 text-sm font-mono">
+            <li>
+              <i class="ri-checkbox-circle-fill text-copper mr-2"></i>Logged
+              roast curves
+            </li>
+            <li>
+              <i class="ri-checkbox-circle-fill text-copper mr-2"></i
+              >Farm-direct sourcing
+            </li>
+            <li>
+              <i class="ri-checkbox-circle-fill text-copper mr-2"></i>Roasted to
+              order
+            </li>
+            <li>
+              <i class="ri-checkbox-circle-fill text-copper mr-2"></i>Shipped
+              within 48h
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!--about-->
+    <!--Menu-->
+    <!-- Menu -->
+    <section id="menu" class="py-24">
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="text-center max-w-md mx-auto opacity-0 translate-y-6 transition-all duration-700 ease-out reveal"
+        >
+          <p class="font-mono text-xs tracking-[0.2em] text-copper mb-2">
+            THIS WEEK'S BAGS
+          </p>
+          <h2 class="font-display text-4xl">Fresh off the drum</h2>
+        </div>
+
+        <ul
+          class="flex flex-wrap justify-center gap-3 py-10 text-sm tracking-wide"
+        >
+          <li
+            data-tab="all"
+            class="tab-btn bg-copper text-roast border border-roast-line px-5 py-2 cursor-pointer transition-colors duration-200"
+          >
+            All
+          </li>
+          <li
+            data-tab="single"
+            class="tab-btn border border-roast-line px-5 py-2 cursor-pointer transition-colors duration-200"
+          >
+            Single-Origin
+          </li>
+          <li
+            data-tab="blend"
+            class="tab-btn border border-roast-line px-5 py-2 cursor-pointer transition-colors duration-200"
+          >
+            Blends
+          </li>
+          <li
+            data-tab="cold"
+            class="tab-btn border border-roast-line px-5 py-2 cursor-pointer transition-colors duration-200"
+          >
+            Cold Brew
+          </li>
+        </ul>
+
+        <ul class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <li
+            class="bean_item single group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >1,850m</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-leaf-line text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">
+              ETHIOPIA · YIRGACHEFFE
+            </p>
+            <h4 class="font-display text-2xl mt-1">Guji Washed</h4>
+            <p class="text-mute text-sm mt-1">
+              Jasmine, peach, bright citrus finish.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$17</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+          <li
+            class="bean_item blend group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >BLEND 04</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-cup-fill text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">
+              BRAZIL + COLOMBIA
+            </p>
+            <h4 class="font-display text-2xl mt-1">House Espresso</h4>
+            <p class="text-mute text-sm mt-1">
+              Chocolate, hazelnut, syrupy body.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$15</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+          <li
+            class="bean_item cold group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >18HR STEEP</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-drop-fill text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">
+              HONDURAS · MARCALA
+            </p>
+            <h4 class="font-display text-2xl mt-1">Cold Brew Concentrate</h4>
+            <p class="text-mute text-sm mt-1">
+              Low acid, dark cherry, smooth finish.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$12</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+          <li
+            class="bean_item single group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >2,100m</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-leaf-line text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">KENYA · NYERI</p>
+            <h4 class="font-display text-2xl mt-1">Kiandu AA</h4>
+            <p class="text-mute text-sm mt-1">
+              Blackcurrant, tomato, winey acidity.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$19</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+          <li
+            class="bean_item blend group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >BLEND 07</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-cup-fill text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">
+              GUATEMALA + BRAZIL
+            </p>
+            <h4 class="font-display text-2xl mt-1">Morning Blend</h4>
+            <p class="text-mute text-sm mt-1">
+              Caramel, almond, easy everyday cup.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$14</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+          <li
+            class="bean_item cold group/card flex relative bg-roast-light border border-roast-line p-6 flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-copper"
+          >
+            <span
+              class="absolute top-4 right-4 font-mono text-[10px] border border-crema text-crema rounded-full px-2 py-1 opacity-0 -rotate-[18deg] scale-[0.85] transition-all duration-300 group-hover/card:opacity-100 group-hover/card:-rotate-12 group-hover/card:scale-100"
+              >18HR STEEP</span
+            >
+            <div
+              class="h-32 grid place-items-center transition-transform duration-500 group-hover/card:scale-[1.08] group-hover/card:-rotate-2"
+            >
+              <i class="ri-drop-fill text-5xl text-copper"></i>
+            </div>
+            <p class="font-mono text-[11px] text-mute mt-3">
+              ETHIOPIA · SIDAMO
+            </p>
+            <h4 class="font-display text-2xl mt-1">Bright Cold Brew</h4>
+            <p class="text-mute text-sm mt-1">
+              Berry-forward, light and floral.
+            </p>
+            <div
+              class="flex items-center justify-between mt-4 opacity-0 translate-y-1.5 transition-all duration-300 group-hover/card:opacity-100 group-hover/card:translate-y-0"
+            >
+              <span class="font-mono text-crema">$13</span>
+              <button
+                class="group/btn relative overflow-hidden border border-copper px-4 py-1.5 text-xs after:content-[''] after:absolute after:inset-0 after:bg-crema after:translate-y-full after:transition-transform after:duration-300 hover:after:translate-y-0"
+              >
+                <span
+                  class="relative z-10 transition-colors duration-300 group-hover/btn:text-roast"
+                  >Add Bag</span
+                >
+              </button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!--menu-->
+    <!--Reviews-->
+    <section
+      id="reviews"
+      class="py-24 bg-roast-light border-y border-roast-line"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <div
+          class="text-center max-w-md mx-auto opacity-0 translate-y-6 transition-all duration-700 ease-out motion-reduce:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none reveal"
+        >
+          <p class="font-mono text-xs tracking-[0.2em] text-copper mb-2">
+            CUPPING NOTES
+          </p>
+          <h2 class="font-display text-4xl">What people taste</h2>
+        </div>
+
+        <div class="swiper mt-14 pb-12">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="bg-roast border border-roast-line p-6 h-full flex flex-col gap-5"
+              >
+                <i class="ri-double-quotes-l text-3xl text-copper"></i>
+                <p class="text-mute">
+                  The Kenya AA genuinely tastes different from anything I've had
+                  at a supermarket roaster. Worth the wait between batches.
+                </p>
+                <div class="mt-auto flex items-center gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-roast-line grid place-items-center"
+                    ><i class="ri-user-3-line text-copper"></i
+                  ></span>
+                  <div>
+                    <p class="font-display">Noor T.</p>
+                    <p class="text-xs text-mute font-mono">
+                      Subscriber since 2023
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="bg-roast border border-roast-line p-6 h-full flex flex-col gap-5"
+              >
+                <i class="ri-double-quotes-l text-3xl text-copper"></i>
+                <p class="text-mute">
+                  Love that the bag tells you the drop temperature. Feels like
+                  they actually want you to understand what you're drinking.
+                </p>
+                <div class="mt-auto flex items-center gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-roast-line grid place-items-center"
+                    ><i class="ri-user-3-line text-copper"></i
+                  ></span>
+                  <div>
+                    <p class="font-display">Sami R.</p>
+                    <p class="text-xs text-mute font-mono">
+                      Subscriber since 2022
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="bg-roast border border-roast-line p-6 h-full flex flex-col gap-5"
+              >
+                <i class="ri-double-quotes-l text-3xl text-copper"></i>
+                <p class="text-mute">
+                  Cold brew concentrate lasted me two weeks of iced coffee and
+                  never got bitter. Ordering again.
+                </p>
+                <div class="mt-auto flex items-center gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-roast-line grid place-items-center"
+                    ><i class="ri-user-3-line text-copper"></i
+                  ></span>
+                  <div>
+                    <p class="font-display">Lina B.</p>
+                    <p class="text-xs text-mute font-mono">
+                      Subscriber since 2024
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="bg-roast border border-roast-line p-6 h-full flex flex-col gap-5"
+              >
+                <i class="ri-double-quotes-l text-3xl text-copper"></i>
+                <p class="text-mute">
+                  House espresso pulls a shot with real crema every time —
+                  finally consistent beans for my home machine.
+                </p>
+                <div class="mt-auto flex items-center gap-3">
+                  <span
+                    class="w-10 h-10 rounded-full bg-roast-line grid place-items-center"
+                    ><i class="ri-user-3-line text-copper"></i
+                  ></span>
+                  <div>
+                    <p class="font-display">Yousef K.</p>
+                    <p class="text-xs text-mute font-mono">
+                      Subscriber since 2021
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+    <!--reviews-->
+
+    <!--Subscribe-->
+    <section id="subscribe" class="py-16 bg-copper">
+      <div
+        class="max-w-6xl mx-auto px-6 flex flex-col gap-6 md:flex-row md:items-center md:justify-between opacity-0 translate-y-6 transition-all duration-700 ease-out reveal"
+      >
+        <div>
+          <h2 class="font-display text-4xl text-roast">
+            Never run out of beans.
+          </h2>
+          <p class="text-roast/70 text-sm mt-1">
+            A fresh bag on your schedule — pause or cancel anytime.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3 sm:flex-row sm:min-w-[380px]">
+          <input
+            type="email"
+            placeholder="Your email address"
+            class="w-full px-4 py-3 bg-roast text-cream placeholder:text-mute outline-none"
+          />
+          <button
+            class="bg-roast text-cream font-medium px-6 py-3 transition-colors duration-200 hover:bg-roast-light whitespace-nowrap"
+          >
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--subscribe-->
+
+    <!--Footer-->
+    <footer class="bg-roast pt-16 pb-8">
+      <div
+        class="max-w-6xl mx-auto px-6 grid grid-cols-1 gap-10 md:grid-cols-4"
+      >
+        <div>
+          <a href="#home" class="font-display italic text-2xl"
+            >EMBER<span class="text-copper not-italic">.</span></a
+          >
+          <p class="text-mute text-sm mt-3">
+            Small-batch roastery. Twelve kilos at a time, four days a week.
+          </p>
+        </div>
+        <div>
+          <p class="font-display text-lg mb-3">Quick Links</p>
+          <div class="flex flex-col gap-2 text-sm text-mute">
+            <a
+              href="#origins"
+              class="transition-colors duration-200 hover:text-copper"
+              >Origins</a
+            >
+            <a
+              href="#about"
+              class="transition-colors duration-200 hover:text-copper"
+              >Story</a
+            >
+            <a
+              href="#menu"
+              class="transition-colors duration-200 hover:text-copper"
+              >Menu</a
+            >
+            <a
+              href="#reviews"
+              class="transition-colors duration-200 hover:text-copper"
+              >Reviews</a
+            >
+          </div>
+        </div>
+        <div>
+          <p class="font-display text-lg mb-3">Hours</p>
+          <div class="flex flex-col gap-2 text-sm text-mute">
+            <p>Sat – Thu: 7:00 AM – 6:00 PM</p>
+            <p>Friday: Closed</p>
+          </div>
+        </div>
+        <div>
+          <p class="font-display text-lg mb-3">Contact</p>
+          <div class="flex flex-col gap-2 text-sm text-mute">
+            <a
+              href="mailto:hello@embercoffee.co"
+              class="transition-colors duration-200 hover:text-copper"
+              >hello@embercoffee.co</a
+            >
+            <div class="flex gap-4 mt-2 text-lg">
+              <i
+                class="ri-instagram-line cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:rotate-[8deg] hover:text-crema"
+              ></i>
+              <i
+                class="ri-facebook-fill cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:rotate-[8deg] hover:text-crema"
+              ></i>
+              <i
+                class="ri-tiktok-fill cursor-pointer transition-all duration-300 hover:-translate-y-1 hover:rotate-[8deg] hover:text-crema"
+              ></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-mute text-xs mt-14">
+        © 2026 EMBER Coffee Roasters. All rights reserved.
+      </p>
+    </footer>
+    <!--footer-->
+
+    <!--Scroll up-->
+    <a
+      href="#home"
+      id="scroll-up"
+      class="fixed right-5 bottom-5 hidden bg-copper text-roast w-11 h-11 rounded-full grid place-items-center shadow-lg transition-colors duration-200 hover:bg-crema z-50"
+    >
+      <i class="ri-arrow-up-line text-xl"></i>
+    </a>
+
+    <!-- Swiper JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--script-->
+    <script src="./script.js"></script>
+  </body>
+</html>

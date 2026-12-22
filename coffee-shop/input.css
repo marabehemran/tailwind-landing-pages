@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@source "index.html";
+
+@theme {
+  --color-dim-50: #5f99f7;
+  --color-dim-100: #5f99f7;
+  --color-dim-200: #38444d;
+  --color-dim-300: #202e3a;
+  --color-dim-400: #253341;
+  --color-dim-500: #5f99f7;
+  --color-dim-600: #5f99f7;
+  --color-dim-700: #192734;
+  --color-dim-800: #162d40;
+  --color-dim-900: #15202b;
+
+  /* ألوان مشروع EMBER */
+  --color-roast: #1a120b;
+  --color-roast-light: #241a10;
+  --color-roast-line: #3a2c1e;
+  --color-mute: #a58f74;
+  --color-copper: #c97a4a;
+  --color-crema: #e0a458;
+
+  /* الخطوط */
+  --font-display: "Fraunces", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-mono-brand: "IBM Plex Mono", monospace;
+
+  --animate-spin-fast: spin 0.5s linear infinite;
+}
+
+.link-active {
+  @apply flex justify-center items-center xl:justify-start text-blue-400;
+}
+
+.link {
+  @apply flex items-center justify-center xl:justify-start text-gray-800 dark:text-white hover:text-blue-400 dark:hover:text-blue-400 transition duration-300 ease-in-out;
+}
+
+.icon {
+  @apply hidden xl:block xl:ml-4 font-bold;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar,
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border: 2px solid #fff;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #374151;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border: 2px solid #374151;
+}

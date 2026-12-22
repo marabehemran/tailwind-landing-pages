@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Nunito:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap");
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-primary: #010a5e;
+  --color-primary-light: #010d78;
+  --color-secondary: #ffcc00;
+  --color-paragraph: #c0c0c0;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-green: #007936;
+  --color-red: #cc3433;
+  --color-dark: #000000;
+  --color-dark-light: #171717;
+
+  /* Fonts */
+  --font-oswald: "Oswald", sans-serif;
+  --font-dmsans: "DM Sans", sans-serif;
+  --font-nunito: "Nunito", sans-serif;
+
+  @keyframes move {
+    50% {
+      transform: translateY(-1rem);
+    }
+  }
+  --animate-moving-y: move 2s linear infinite;
+}
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply text-white bg-primary tracking-wider font-dmsans dark:bg-dark;
+  }
+}
+@layer utilities {
+  .home-title,
+  .card_title,
+  .section_title {
+    @apply text-4xl font-oswald font-bold uppercase lg:text-6xl;
+  }
+  .separator {
+    @apply w-28 h-[2px] bg-secondary my-5;
+  }
+  .section_title {
+    @apply text-3xl;
+  }
+  .paragraph {
+    @apply text-paragraph text-xs leading-5;
+  }
+  .card_title {
+    @apply text-xl;
+  }
+}
+@layer components {
+  .btn {
+    @apply inline-block text-sm py-3 px-8 capitalize text-center cursor-pointer rounded-md ease-linear duration-300;
+  }
+  .btn-primary {
+    @apply text-black bg-secondary hover:opacity-75;
+  }
+  .container {
+    @apply mx-auto px-6 md:px-10 lg:px-18 xl:px-50;
+  }
+}
+
+.tabs_wrap ul li:hover,
+.tabs_wrap ul li.active {
+  @apply bg-secondary text-black;
+}
